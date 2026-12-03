@@ -2,7 +2,7 @@
 
 First-year **Artificial Intelligence** student at the **University of South Florida** (Class of 2030).
 
-### What I'm working on
+### The Projects I've Worked On:
 - 🔍 **Computer Vision Traffic Analyzer** — software tester on a six-person GDG at USF team building a system that detects, tracks, and counts vehicles in traffic video (Python, YOLO, OpenCV). [View the repo](https://github.com/nickfiorenza10/computer-vision-traffic-analyzer-gdg)
 - 🤖 **Florida College Readiness Chatbot** — source-grounded NotebookLM chatbot built for my AI Fundamentals capstone; tested 13 questions and improved results from 10/13 to 13/13 passing
 
